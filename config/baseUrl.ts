@@ -1,0 +1,1 @@
+export const API_BASE_URL ='https://qa-api.wiznovy.com/api/v1';

@@ -1,0 +1,1 @@
+// This file has been removed as it was only used in SearchPage which is not used anywhere in the project
